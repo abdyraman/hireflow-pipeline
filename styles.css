@@ -347,3 +347,4 @@ summary:focus-visible {
   html { scroll-behavior: auto; }
 }
 .site-footer a:hover { color: var(--green); }
+.plan-currency { font-size: 22px; font-weight: 600; color: var(--text-soft); }

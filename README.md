@@ -17,8 +17,7 @@ Checked at 375, 768 and 1440 px wide: no sideways scrolling, layout matches the 
 In `index.html`:
 1. **`[SIGNUP FORM LINK]`**: paste the Microsoft Form URL into the button in the `#start` section.
 2. **`[STRIPE PAYMENT LINK]`**: paste the Stripe Payment Link (`https://buy.stripe.com/...`) into the "Buy HireFlow Pro" button in the `#plans` section.
-3. **`[PRO FEATURES]`**: list what Pro adds, one `<li>` each, in the Pro card.
-4. **`https://YOUR-DOMAIN`**: after deploying, replace it (4 places in the `<head>`) with the live address. LinkedIn needs these full URLs to show the preview image.
+3. **`https://YOUR-DOMAIN`**: after deploying, replace it (4 places in the `<head>`) with the live address. LinkedIn needs these full URLs to show the preview image.
 
 ## Deploy
 - **Netlify (easiest):** go to app.netlify.com/drop and drag this folder onto the page.
