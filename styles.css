@@ -238,6 +238,7 @@ summary { cursor: pointer; }
 .founder-photo {
   width: 100%;
   max-width: 300px;
+  height: auto;
   aspect-ratio: 1 / 1;
   border-radius: 20px;
   background: var(--tint);
