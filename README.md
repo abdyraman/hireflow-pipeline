@@ -16,7 +16,7 @@ Checked at 375, 768 and 1440 px wide: no sideways scrolling, layout matches the 
 ## Before launch
 In `index.html`:
 1. **`[SIGNUP FORM LINK]`**: paste the Microsoft Form URL into the button in the `#start` section.
-2. **`[STRIPE PAYMENT LINK]`**: paste the Stripe Payment Link (`https://buy.stripe.com/...`) into the "Buy HireFlow Pro" button in the `#plans` section.
+2. **`[STRIPE PAYMENT LINK]`**: paste the Stripe Payment Link (`https://buy.stripe.com/...`) into both "Buy HireFlow Pro" buttons (the `#plans` and `#start` sections).
 3. **`[QUESTION FORM ENDPOINT]`**: the "Ask your question" form in the FAQ needs somewhere to send messages. Create a free form at formspree.io, then paste its endpoint (`https://formspree.io/f/...`) into the form's `action`.
 4. **`https://YOUR-DOMAIN`**: after deploying, replace it (4 places in the `<head>`) with the live address. LinkedIn needs these full URLs to show the preview image.
 

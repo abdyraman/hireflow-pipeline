@@ -367,6 +367,24 @@ summary { cursor: pointer; }
   font-size: 19px;
 }
 
+.start-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+.btn-outline-light,
+.btn-outline-light:hover {
+  display: inline-block;
+  background: transparent;
+  color: var(--white);
+  border: 2px solid var(--white);
+  padding: 14px 26px;
+  font-size: 19px;
+}
+.btn-outline-light:hover { background: rgba(255, 255, 255, 0.12); }
+.start .btn:focus-visible { outline-color: var(--white); }
+
 /* ---------- Footer ---------- */
 .site-footer {
   padding: 32px 24px;
