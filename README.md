@@ -11,12 +11,14 @@ Plain HTML + CSS, no build step. Upload this whole folder as-is to any static ho
 | `founder.jpg` | Founder photo, 600×600 |
 | `og-image.png` | 1200×630 link-preview image for LinkedIn |
 
-Checked against the approved design at 375, 768 and 1440 px wide: the screenshots match.
+Checked at 375, 768 and 1440 px wide: no sideways scrolling, layout matches the approved design.
 
 ## Before launch
 In `index.html`:
 1. **`[SIGNUP FORM LINK]`**: paste the Microsoft Form URL into the button in the `#start` section.
-2. **`https://YOUR-DOMAIN`**: after deploying, replace it (4 places in the `<head>`) with the live address. LinkedIn needs these full URLs to show the preview image.
+2. **`[STRIPE PAYMENT LINK]`**: paste the Stripe Payment Link (`https://buy.stripe.com/...`) into the "Buy HireFlow Pro" button in the `#plans` section.
+3. **`[PRO FEATURES]`**: list what Pro adds, one `<li>` each, in the Pro card.
+4. **`https://YOUR-DOMAIN`**: after deploying, replace it (4 places in the `<head>`) with the live address. LinkedIn needs these full URLs to show the preview image.
 
 ## Deploy
 - **Netlify (easiest):** go to app.netlify.com/drop and drag this folder onto the page.

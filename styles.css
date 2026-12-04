@@ -198,8 +198,13 @@ summary { cursor: pointer; }
 
 /* ---------- What's included ---------- */
 .plans { background: var(--band); }
-.plans .split { align-items: center; }
-.plans .lead { max-width: 520px; }
+.plans-intro { margin: 0 0 40px; }
+.plans .lead { max-width: 640px; }
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
 .plan-card {
   border-radius: 18px;
   padding: 32px;
@@ -215,7 +220,18 @@ summary { cursor: pointer; }
   font-weight: 700;
 }
 .plan-card .bullets { gap: 8px; }
-.plan-card .btn { text-align: center; padding: 14px; }
+.plan-card .btn { text-align: center; padding: 14px; margin-top: auto; }
+.plan-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 12px;
+}
+.plan-pro {
+  border: 2px solid var(--green);
+  box-shadow: 0 12px 32px rgba(20, 33, 29, 0.08);
+}
 
 /* ---------- Needs / won'ts ---------- */
 .needs h2 { margin: 0 0 16px; font-size: 46px; }
