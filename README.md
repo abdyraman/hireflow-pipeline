@@ -15,8 +15,8 @@ Checked against the approved design at 375, 768 and 1440 px wide: the screenshot
 ## Before launch
 In `index.html`:
 1. **`[SIGNUP FORM LINK]`**: paste the Microsoft Form URL into the button in the `#start` section.
-3. **Founder photo**: add `founder.jpg` (square, at least 600×600) to this folder and swap the `ZA` placeholder `<div>` for the `<img>` shown in the comment above it.
-4. **`https://YOUR-DOMAIN`**: after deploying, replace it (4 places in the `<head>`) with the live address. LinkedIn needs these full URLs to show the preview image.
+2. **Founder photo**: add `founder.jpg` (square, at least 600×600) to this folder and swap the `ZA` placeholder `<div>` for the `<img>` shown in the comment above it.
+3. **`https://YOUR-DOMAIN`**: after deploying, replace it (4 places in the `<head>`) with the live address. LinkedIn needs these full URLs to show the preview image.
 
 ## Deploy
 - **Netlify (easiest):** go to app.netlify.com/drop and drag this folder onto the page.
