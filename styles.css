@@ -407,3 +407,26 @@ summary:focus-visible {
 }
 .site-footer a:hover { color: var(--green); }
 .plan-currency { font-size: 22px; font-weight: 600; color: var(--text-soft); }
+.price-old {
+  font-size: 30px;
+  font-weight: 600;
+  color: var(--text-soft);
+  text-decoration: line-through;
+  text-decoration-color: #D32F2F;
+  text-decoration-thickness: 3px;
+  margin-right: 6px;
+}
+.offer-note {
+  margin: -8px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #B42318;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
