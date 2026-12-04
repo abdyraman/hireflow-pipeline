@@ -174,6 +174,18 @@ Connect on LinkedIn</a>
 <details class="card"><summary>Where is my data kept?</summary><p>In your own Google Drive. We don't keep a copy.</p></details>
 <details class="card"><summary>How long does setup take?</summary><p>About 20 minutes.</p></details>
 </div>
+<!-- Before launch: set action to your form endpoint, e.g. https://formspree.io/f/xxxxxxx -->
+<form class="ask-form card" action="[QUESTION FORM ENDPOINT]" method="POST">
+<h3>Ask your question</h3>
+<p class="ask-note">We'll reply by email.</p>
+<label for="ask-question">Your question</label>
+<textarea id="ask-question" name="message" rows="4" required></textarea>
+<label for="ask-email">Your email</label>
+<input id="ask-email" type="email" name="email" autocomplete="email" required>
+<input type="hidden" name="_subject" value="New question from the HireFlow Pipeline site">
+<input type="text" name="_gotcha" class="ask-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button type="submit" class="btn btn-primary">Send question</button>
+</form>
 </section>
 
 <section id="start" class="start">

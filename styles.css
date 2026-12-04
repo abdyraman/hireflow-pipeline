@@ -306,6 +306,47 @@ summary { cursor: pointer; }
 .faq details { border-radius: 14px; padding: 18px 22px; }
 .faq summary { font-weight: 600; font-size: 19px; }
 .faq details p { margin: 12px 0 0; color: var(--text-muted); }
+.ask-form {
+  margin-top: 28px;
+  border-radius: 18px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.ask-form h3 { margin: 0; font-size: 27px; }
+.ask-note { margin: 0 0 8px; color: var(--text-muted); }
+.ask-form label { font-weight: 600; font-size: 16px; margin-top: 8px; }
+.ask-form textarea,
+.ask-form input {
+  font: inherit;
+  font-size: 17px;
+  color: var(--dark);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.ask-form textarea { resize: vertical; min-height: 110px; }
+.ask-form textarea:focus,
+.ask-form input:focus {
+  outline: 3px solid var(--teal);
+  outline-offset: 1px;
+  background: var(--white);
+}
+.ask-form .btn {
+  margin-top: 12px;
+  align-self: flex-start;
+  border: 0;
+  cursor: pointer;
+  padding: 14px 24px;
+  font: inherit;
+  font-weight: 600;
+}
+.ask-form .btn:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.ask-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 
 /* ---------- Sign-up ---------- */
 .start { background: var(--green); color: var(--white); }
