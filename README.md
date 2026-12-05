@@ -17,10 +17,11 @@ Checked at 375, 768 and 1440 px wide: no sideways scrolling, layout matches the 
 ## Sign-up form
 The Lite sign-up form in the `#start` section is a MailerLite embedded form (group "HireFlow Lite", double opt-in). Its welcome email is set up in MailerLite → Automations.
 
+## Question form
+The "Ask your question" form in the FAQ posts to Formspree (`https://formspree.io/f/mdeznrzr`), which emails each question to hello@hireflowpipeline.com.
+
 ## Before launch
-In `index.html`:
-1. **`[STRIPE PAYMENT LINK]`**: paste the Stripe Payment Link (`https://buy.stripe.com/...`) into both "Buy HireFlow Pro" buttons (the `#plans` and `#start` sections).
-2. **`[QUESTION FORM ENDPOINT]`**: the "Ask your question" form in the FAQ needs somewhere to send messages. Create a free form at formspree.io, then paste its endpoint (`https://formspree.io/f/...`) into the form's `action`.
+In `index.html`, replace **`[STRIPE PAYMENT LINK]`** with the Stripe Payment Link (`https://buy.stripe.com/...`) in both "Buy HireFlow Pro" buttons (the `#plans` and `#start` sections).
 
 ## Deploy
 - **Netlify (easiest):** go to app.netlify.com/drop and drag this folder onto the page.
