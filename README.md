@@ -20,8 +20,10 @@ The Lite sign-up form in the `#start` section is a MailerLite embedded form (gro
 ## Question form
 The "Ask your question" form in the FAQ posts to Formspree (`https://formspree.io/f/mdeznrzr`), which emails each question to hello@hireflowpipeline.com.
 
-## Before launch
-In `index.html`, replace **`[STRIPE PAYMENT LINK]`** with the Stripe Payment Link (`https://buy.stripe.com/...`) in both "Buy HireFlow Pro" buttons (the `#plans` and `#start` sections).
+## Buy buttons
+Both "Buy HireFlow Pro" buttons (the `#plans` and `#start` sections) link to the Stripe Payment Link `https://buy.stripe.com/8x29AM5u7cHTfVu2Gvbwk00`, with `?prefilled_promo_code=LAUNCH50` added to apply the launch discount.
+
+After February 28, 2027: remove `?prefilled_promo_code=LAUNCH50` from both buttons, and change the price back to $20 in the Pro card, the intro line and both buttons.
 
 ## Deploy
 - **Netlify (easiest):** go to app.netlify.com/drop and drag this folder onto the page.
