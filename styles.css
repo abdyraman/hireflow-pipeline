@@ -230,6 +230,7 @@ summary { cursor: pointer; }
   font-size: 42px;
   font-weight: 700;
 }
+.plan-summary { margin: 0; font-weight: 600; color: var(--text-muted); }
 .plan-card .bullets { gap: 8px; }
 .plan-card .btn { text-align: center; padding: 14px; margin-top: auto; }
 .plan-head {
