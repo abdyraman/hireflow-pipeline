@@ -524,3 +524,7 @@ summary:focus-visible {
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+/* COMING SOON (temporary): greyed-out buttons while HireFlow isn't open yet. Safe to delete after launch. */
+.is-disabled,
+.is-disabled:hover { display: inline-block; opacity: 0.55; cursor: not-allowed; pointer-events: none; }
