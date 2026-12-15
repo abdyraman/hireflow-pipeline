@@ -361,6 +361,8 @@ summary { cursor: pointer; }
 }
 .ask-form .btn:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
 .ask-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.custom-form { max-width: 640px; margin: 32px auto 0; scroll-margin-top: 96px; }
+.ask-form .optional { font-weight: 400; color: var(--text-muted); }
 
 /* ---------- Sign-up ---------- */
 .start { background: var(--green); color: var(--white); }

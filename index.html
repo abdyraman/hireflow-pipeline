@@ -143,10 +143,25 @@
 <li>I help you run your daily job search with HireFlow</li>
 <li>A weekly check-up with me for one month</li>
 </ul>
-<a href="mailto:hello@hireflowpipeline.com?subject=Custom%20offer%20for%20me" class="btn btn-primary">Ask about the custom offer</a>
+<a href="#custom-request" class="btn btn-primary">Ask about the custom offer</a>
 <p class="plan-contact">Or email me at <a href="mailto:hello@hireflowpipeline.com?subject=Custom%20offer%20for%20me">hello@hireflowpipeline.com</a></p>
 </div>
 </div>
+<!-- Custom offer requests go through the same Formspree form as "Ask your question", with their own subject line -->
+<form id="custom-request" class="ask-form custom-form card" action="https://formspree.io/f/mdeznrzr" method="POST">
+<h3>Ask about the custom offer</h3>
+<p class="ask-note">Tell me a little about your search. I'll reply by email within 24 hours to book your first call.</p>
+<label for="custom-name">Your name</label>
+<input id="custom-name" type="text" name="name" autocomplete="name" required>
+<label for="custom-email">Your email</label>
+<input id="custom-email" type="email" name="email" autocomplete="email" required>
+<label for="custom-message">What jobs are you looking for? <span class="optional">(optional)</span></label>
+<textarea id="custom-message" name="message" rows="3"></textarea>
+<input type="hidden" name="offer" value="Custom offer for you">
+<input type="hidden" name="_subject" value="New custom offer request from the HireFlow Pipeline site">
+<input type="text" name="_gotcha" class="ask-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button type="submit" class="btn btn-primary">Send request</button>
+</form>
 </div>
 </section>
 
