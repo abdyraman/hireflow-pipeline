@@ -233,6 +233,8 @@ summary { cursor: pointer; }
 .plan-summary { margin: 0; font-weight: 600; color: var(--text-muted); }
 .plan-card .bullets { gap: 8px; }
 .plan-card .btn { text-align: center; padding: 14px; margin-top: auto; }
+.plan-contact { margin: -6px 0 0; text-align: center; font-size: 15px; color: var(--text-muted); }
+.plan-contact a { color: inherit; font-weight: 600; }
 .plan-head {
   display: flex;
   flex-wrap: wrap;
