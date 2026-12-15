@@ -133,7 +133,9 @@
 <!-- Stripe Payment Link. The ?prefilled_promo_code=LAUNCH50 part applies the launch discount: remove it from both Pro buttons after Feb 28, 2027. -->
 <a href="https://buy.stripe.com/8x29AM5u7cHTfVu2Gvbwk00?prefilled_promo_code=LAUNCH50" class="btn btn-primary">Buy HireFlow Pro: $10&nbsp;CAD</a>
 </div>
-<div class="plan-card card">
+</div>
+<!-- Custom offer requests go through the same Formspree form as "Ask your question", with their own subject line -->
+<form id="custom-request" class="ask-form custom-form card" action="https://formspree.io/f/mdeznrzr" method="POST">
 <div class="plan-head"><h3>Custom offer for you</h3><span class="pill">One-on-one</span></div>
 <p class="plan-price"><span class="plan-currency">From</span> $50 <span class="plan-currency">CAD</span></p>
 <p class="plan-summary">HireFlow, set up and run with my help</p>
@@ -143,14 +145,7 @@
 <li>I help you run your daily job search with HireFlow</li>
 <li>A weekly check-up with me for one month</li>
 </ul>
-<a href="#custom-request" class="btn btn-primary">Ask about the custom offer</a>
-<p class="plan-contact">Or email me at <a href="mailto:hello@hireflowpipeline.com?subject=Custom%20offer%20for%20me">hello@hireflowpipeline.com</a></p>
-</div>
-</div>
-<!-- Custom offer requests go through the same Formspree form as "Ask your question", with their own subject line -->
-<form id="custom-request" class="ask-form custom-form card" action="https://formspree.io/f/mdeznrzr" method="POST">
-<h3>Ask about the custom offer</h3>
-<p class="ask-note">Tell me a little about your search. I'll reply by email within 24 hours to book your first call.</p>
+<p class="ask-note custom-ask">Tell me a little about your search. I'll reply by email within 24 hours to book your first call.</p>
 <label for="custom-name">Your name</label>
 <input id="custom-name" type="text" name="name" autocomplete="name" required>
 <label for="custom-email">Your email</label>
@@ -160,7 +155,8 @@
 <input type="hidden" name="offer" value="Custom offer for you">
 <input type="hidden" name="_subject" value="New custom offer request from the HireFlow Pipeline site">
 <input type="text" name="_gotcha" class="ask-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
-<button type="submit" class="btn btn-primary">Send request</button>
+<button type="submit" class="btn btn-primary">Ask about the custom offer</button>
+<p class="plan-contact custom-contact">Or email me at <a href="mailto:hello@hireflowpipeline.com?subject=Custom%20offer%20for%20me">hello@hireflowpipeline.com</a></p>
 </form>
 </div>
 </section>
